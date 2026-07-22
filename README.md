@@ -1,10 +1,45 @@
 # iSwitcher
-Support for the immersive music experience.
 
-Apple version:
-Open the Music app, play the music,then click the iSwitcher. You can switch songs without any accessories, and you don’t have to open your eyes, especially when you are resting.
-Long-press the icon to open the Invitation page (before short-press or click). Click the <- button at the top to go back to the switch widget.
+**Enjoy an immersive music experience with effortless song switching.**
 
-Android version:
-Open music apps, such as YouTube Music or Spotify, then click the iSwitcher. You can switch songs without any accessories, and you don’t have to open your eyes, especially when you are resting.
+iSwitcher lets you switch to the next song with a simple tap—no accessories required. It's designed for moments when you don't want to look at or interact with your phone, such as relaxing, resting, meditating, or dancing.
+
+## Features
+
+* 🎵 Switch songs with a single tap.
+* 👆 No external accessories required.
+* 😌 Keep your eyes closed while enjoying your music.
+
+## Apple (iOS)
+
+1. Open the **Music** app and start playing your music.
+2. Launch **iSwitcher**.
+3. Tap the switch button to move to the next or previous song.
+
+### Invitation Page
+
+To open the **Invitation** page, **long-press the iSwitcher icon** (instead of tapping it). To return to the song-switching widget, tap the **Back (<)** button at the top of the screen.
+
+## Android (testing)
+
+1. Open your favorite music app, such as **YouTube Music** or **Spotify**, and start playing music.
+2. Launch **iSwitcher**.
+3. Tap the switch button to move to the next or previous song.
+
+## Typical Use Cases
+
+iSwitcher is ideal for:
+
+* 😴 Resting or taking a nap
+* 🧘 Meditation and relaxation
+* 💪 Workouts or dancing
+* 🛏️ Listening to music before falling asleep
+
+## Feedback
+
+Your feedback is greatly appreciated! If you encounter any issues or have suggestions for improving iSwitcher, please open an issue on GitHub or contact the developer.
+
+---
+
+Enjoy a smoother, more immersive music experience with **iSwitcher**.
 
