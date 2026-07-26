@@ -16,9 +16,12 @@ Musicontrol lets you switch to the next song with a simple tap—no accessories 
 2. Launch **Musicontrol**.
 3. Tap the switch button to move to the next or previous song.
 
-### Invitation Page
+### Settings Page
 
-To open the **Invitation** page, **long-press the Musicontrol icon** (instead of tapping it). To return to the song-switching widget, tap the **Back (<)** button at the top of the screen.
+To open the **Settings** page, **long-press the Musicontrol icon** (instead of tapping it). You may turn the "Swipe Control" on, so that you can control the music or song with swipe.
+
+### Continue Enjoying 
+Enjoy a free one-month trial! Simply long-press the rose icon and select "Continue Enjoying" to subscribe or share the app with your friends. 
 
 ## Android (testing)
 
@@ -41,5 +44,5 @@ Your feedback is greatly appreciated! If you encounter any issues or have sugges
 
 ---
 
-Enjoy a smoother, more immersive music experience with **iSwitcher**.
+Enjoy a smoother, more immersive music experience with **Musicontrol**.
 
