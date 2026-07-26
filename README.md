@@ -21,7 +21,7 @@ Musicontrol lets you switch to the next song with a simple tap—no accessories 
 To open the **Settings** page, **long-press the Musicontrol icon** (instead of tapping it). You may turn the "Swipe Control" on, so that you can control the music or song with swipe.
 
 ### Continue Enjoying 
-Enjoy a free one-month trial! Simply long-press the rose icon and select "Continue Enjoying" to subscribe or share the app with your friends. 
+Enjoy a free one-month trial! Simply long-press the rose icon (before launching it) and select "Continue Enjoying" to subscribe or share the app with your friends. 
 
 ## Android (testing)
 
