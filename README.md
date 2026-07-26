@@ -1,8 +1,8 @@
-# iSwitcher
+# Musicontrol
 
 **Enjoy an immersive music experience with effortless song switching.**
 
-iSwitcher lets you switch to the next song with a simple tap—no accessories required. It's designed for moments when you don't want to look at or interact with your phone, such as relaxing, resting, meditating, or dancing.
+Musicontrol lets you switch to the next song with a simple tap—no accessories required. It's designed for moments when you don't want to look at or interact with your phone, such as relaxing, resting, meditating, or dancing.
 
 ## Features
 
@@ -13,22 +13,22 @@ iSwitcher lets you switch to the next song with a simple tap—no accessories re
 ## Apple (iOS)
 
 1. Open the **Music** app and start playing your music.
-2. Launch **iSwitcher**.
+2. Launch **Musicontrol**.
 3. Tap the switch button to move to the next or previous song.
 
 ### Invitation Page
 
-To open the **Invitation** page, **long-press the iSwitcher icon** (instead of tapping it). To return to the song-switching widget, tap the **Back (<)** button at the top of the screen.
+To open the **Invitation** page, **long-press the Musicontrol icon** (instead of tapping it). To return to the song-switching widget, tap the **Back (<)** button at the top of the screen.
 
 ## Android (testing)
 
 1. Open your favorite music app, such as **YouTube Music** or **Spotify**, and start playing music.
-2. Launch **iSwitcher**.
+2. Launch **Musicontrol**.
 3. Tap the switch button to move to the next or previous song.
 
 ## Typical Use Cases
 
-iSwitcher is ideal for:
+Musicontrol is ideal for:
 
 * 😴 Resting or taking a nap
 * 🧘 Meditation and relaxation
@@ -37,7 +37,7 @@ iSwitcher is ideal for:
 
 ## Feedback
 
-Your feedback is greatly appreciated! If you encounter any issues or have suggestions for improving iSwitcher, please open an issue on GitHub or contact the developer.
+Your feedback is greatly appreciated! If you encounter any issues or have suggestions for improving Musicontrol, please open an issue on GitHub or contact the developer.
 
 ---
 
